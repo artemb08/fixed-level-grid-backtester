@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+.venv*/
+venv/
+ENV/
+env/
+
+.DS_Store
+.idea/
+.vscode/
+
+# outputs
+*.csv
+*.png
+*.jpg
+*.jpeg
